@@ -1,1 +1,144 @@
-{"name":"Hamad.H","headerTaglineOne":"Hello 👋","headerTaglineTwo":"I'm Hamad Hameed - curious","headerTaglineThree":"Full Stack Dev","headerTaglineFour":" based in Lahore, Pakistan","showCursor":true,"showBlog":true,"darkMode":true,"showResume":true,"socials":[{"id":"1","title":"Github","link":"https://github.com/hamad5609"},{"id":"2","title":"LinkedIn","link":"https://www.linkedin.com/in/hamad-hameed-profile/"},{"id":"4","title":"WhatsApp","link":"https://api.whatsapp.com/send/?phone=923326616636&text&type=phone_number&app_absent=0"},{"id":"5","title":"Email","link":"mailto:hheview@gmail.com"}],"projects":[{"id":"1","title":"E-Commerce Platform","description":"A modern health and wellness e-commerce platform designed to deliver a seamless shopping experience. The website features optimized product browsing, secure checkout, and responsive design, enabling customers to explore premium supplements.","imageSrc":"https://www.nextauratech.com/images/nutrian-portfolio.jpg","url":"https://nutrian.uk/"},{"id":"2","title":"Facing North","description":"A fast and optimized travel website crafted with Next.js to deliver exceptional performance and usability. Designed for travel enthusiasts, this platform provides a user-friendly interface for exploring and booking travel destinations effortlessly.","imageSrc":"https://www.hmdofficials.com/static/media/facing-north.b422f503923ce7852f3c.JPG","url":"https://facingnorthtravels.com/"},{"id":"3","title":"Scatbags","description":"High-performance eCommerce site for Scat Bags using modern web technologies, built with React and Next Js 15. Focused on clean UI/UX, seamless navigation, and optimized product browsing experience tailored for outdoor enthusiasts.","imageSrc":"https://res.cloudinary.com/dguh6qtem/image/upload/v1744733619/tgejkff4kvwnzqcq7r7x.png","url":"https://www.scatbags.com.au/"},{"id":"4","title":"Nexews","description":"A cutting-edge news platform built with Next.js for the frontend and Strapi for backend content management. The website ensures a seamless browsing experience while maintaining robust functionality for delivering real-time news updates.","imageSrc":"https://www.hmdofficials.com/static/media/nexews.7a7f47748f37317398e4.JPG","url":"https://nexews.vercel.app/"},{"id":"5","title":"Modern Hiring & Recruitment Platform","description":"A professional recruitment platform designed to connect businesses with top talent. The system provides streamlined job listings, candidate applications, and efficient employer dashboards to simplify the hiring process.","imageSrc":"https://workfinity.vercel.app/meta-img.png","url":"https://work-finity.com/"},{"id":"6","title":"Alpha Cards","description":"Alpha Cards is an interactive online platform built with React.js, designed for creating custom cards with ease and creativity.","imageSrc":"https://www.hmdofficials.com/static/media/7.3fb3b88da7adac2105a0.JPG","url":"https://get-alpha-cards-online.netlify.app/"},{"id":"4bc81295-a16d-40ad-8786-f01a1929637d","title":"4Devari","description":"A real estate platform inspired by Zameen dot com, built using the MENN stack (MongoDB, Express, Node.js, and Next.js). This platform provides a seamless experience for property listings, searches, and user interactions, offering an efficient solution for real estate needs.","imageSrc":"https://www.hmdofficials.com/static/media/4devari.a0293744c7e8f8b745da.JPG","url":"https://zilaay-front.vercel.app/"}],"services":[{"id":"1","title":"Custom Front-End Development","description":"I have build many dynamic, interactive, and scalable web applications tailored to client needs."},{"id":"2","title":"Responsive Design","description":"I ensure every application works seamlessly across all devices, from desktops to mobile."},{"id":"3","title":"Dynamic UIs","description":" I create interactive and reusable components to build scalable web applications."},{"id":"4","title":"Performance Optimization","description":"I focus on speed and efficiency to give users the best experience possible."},{"id":"ad7773c8-250a-4ebd-a15a-1164b7c98a91","title":"API Integration","description":"Connecting front-end interfaces to REST or GraphQL APIs for real-time functionality."},{"id":"294e37ab-6a1b-4240-849a-13415e6ec993","title":"Modern Styling","description":"I work with tools like Tailwind CSS, Material UI, and custom CSS for clean and modern designs."}],"aboutpara":"Hi, I’m Hamad – a Full Stack web developer with over 4 years of hands-on experience, specializing in React, Next.js, Nodejs and much more. I focus on building modern, responsive, and functional web applications with clean, industry-standard code. My expertise lies in creating reusable components, implementing visually appealing designs, and delivering seamless user experiences. I’ve successfully completed advanced professional projects and have experience collaborating with other developers to build scalable and efficient solutions. With a strong understanding of modern design principles and a passion for functional development, I’m committed to turning ideas into high-performance, user-friendly web applications. Let’s create something amazing together!","resume":{"tagline":"👋  I'm a Full stack Dev","description":"I have delivered world-class user experiences to millions of people. Well-versed with React,Next,Javascript,Node Js and most of the Web frameworks.","experiences":[{"id":"1","dates":"March 2022","type":"Freelance","position":"Frontend Engineer","bullets":"Worked on the frontend of a 4devari Web application build with Next.js"},{"id":"d495c23b-4f65-479a-9b8a-cfbc1c089725","dates":"July 2023","type":"Freelance","position":"Frontend Engineer","bullets":"Worked on the frontend of a Facing North application build with Next.js"}],"education":{"universityName":"Virtual University","universityDate":"2020-2024","universityPara":"BSCS"},"languages":["Javascript","HTML5","CSS"],"frameworks":["React","Next Js","NodeJs ","Express Js"],"others":["Sass","Redux Toolkit","Mongo DB","React Bootstrap","Material UI","RESTful APIs"]}}
+{
+  "name": "Hamad.H",
+  "headerTaglineOne": "Hello 👋",
+  "headerTaglineTwo": "I'm Hamad Hameed - curious",
+  "headerTaglineThree": "Full Stack Dev",
+  "headerTaglineFour": " based in Lahore, Pakistan",
+  "showCursor": true,
+  "showBlog": true,
+  "darkMode": true,
+  "showResume": true,
+  "socials": [
+    { "id": "1", "title": "Github", "link": "https://github.com/hamad5609" },
+    {
+      "id": "2",
+      "title": "LinkedIn",
+      "link": "https://www.linkedin.com/in/hamad-hameed-profile/"
+    },
+    {
+      "id": "4",
+      "title": "WhatsApp",
+      "link": "https://api.whatsapp.com/send/?phone=923326616636&text&type=phone_number&app_absent=0"
+    },
+    { "id": "5", "title": "Email", "link": "mailto:hheview@gmail.com" }
+  ],
+  "projects": [
+    {
+      "id": "1",
+      "title": "E-Commerce Platform",
+      "description": "A modern health and wellness e-commerce platform designed to deliver a seamless shopping experience. The website features optimized product browsing, secure checkout, and responsive design, enabling customers to explore premium supplements.",
+      "imageSrc": "https://nutrian.uk/cdn/shop/files/preview-2.png",
+      "url": "https://nutrian.uk/"
+    },
+    {
+      "id": "2",
+      "title": "Facing North",
+      "description": "A fast and optimized travel website crafted with Next.js to deliver exceptional performance and usability. Designed for travel enthusiasts, this platform provides a user-friendly interface for exploring and booking travel destinations effortlessly.",
+      "imageSrc": "https://www.hmdofficials.com/static/media/facing-north.b422f503923ce7852f3c.JPG",
+      "url": "https://facingnorthtravels.com/"
+    },
+    {
+      "id": "3",
+      "title": "Scatbags",
+      "description": "High-performance eCommerce site for Scat Bags using modern web technologies, built with React and Next Js 15. Focused on clean UI/UX, seamless navigation, and optimized product browsing experience tailored for outdoor enthusiasts.",
+      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1744733619/tgejkff4kvwnzqcq7r7x.png",
+      "url": "https://www.scatbags.com.au/"
+    },
+    {
+      "id": "4",
+      "title": "Nexews",
+      "description": "A cutting-edge news platform built with Next.js for the frontend and Strapi for backend content management. The website ensures a seamless browsing experience while maintaining robust functionality for delivering real-time news updates.",
+      "imageSrc": "https://www.hmdofficials.com/static/media/nexews.7a7f47748f37317398e4.JPG",
+      "url": "https://nexews.vercel.app/"
+    },
+    {
+      "id": "5",
+      "title": "Modern Hiring & Recruitment Platform",
+      "description": "A professional recruitment platform designed to connect businesses with top talent. The system provides streamlined job listings, candidate applications, and efficient employer dashboards to simplify the hiring process.",
+      "imageSrc": "https://workfinity.vercel.app/meta-img.png",
+      "url": "https://work-finity.com/"
+    },
+    {
+      "id": "6",
+      "title": "Alpha Cards",
+      "description": "Alpha Cards is an interactive online platform built with React.js, designed for creating custom cards with ease and creativity.",
+      "imageSrc": "https://www.hmdofficials.com/static/media/7.3fb3b88da7adac2105a0.JPG",
+      "url": "https://get-alpha-cards-online.netlify.app/"
+    },
+    {
+      "id": "4bc81295-a16d-40ad-8786-f01a1929637d",
+      "title": "4Devari",
+      "description": "A real estate platform inspired by Zameen dot com, built using the MENN stack (MongoDB, Express, Node.js, and Next.js). This platform provides a seamless experience for property listings, searches, and user interactions, offering an efficient solution for real estate needs.",
+      "imageSrc": "https://www.hmdofficials.com/static/media/4devari.a0293744c7e8f8b745da.JPG",
+      "url": "https://zilaay-front.vercel.app/"
+    }
+  ],
+  "services": [
+    {
+      "id": "1",
+      "title": "Custom Front-End Development",
+      "description": "I have build many dynamic, interactive, and scalable web applications tailored to client needs."
+    },
+    {
+      "id": "2",
+      "title": "Responsive Design",
+      "description": "I ensure every application works seamlessly across all devices, from desktops to mobile."
+    },
+    {
+      "id": "3",
+      "title": "Dynamic UIs",
+      "description": " I create interactive and reusable components to build scalable web applications."
+    },
+    {
+      "id": "4",
+      "title": "Performance Optimization",
+      "description": "I focus on speed and efficiency to give users the best experience possible."
+    },
+    {
+      "id": "ad7773c8-250a-4ebd-a15a-1164b7c98a91",
+      "title": "API Integration",
+      "description": "Connecting front-end interfaces to REST or GraphQL APIs for real-time functionality."
+    },
+    {
+      "id": "294e37ab-6a1b-4240-849a-13415e6ec993",
+      "title": "Modern Styling",
+      "description": "I work with tools like Tailwind CSS, Material UI, and custom CSS for clean and modern designs."
+    }
+  ],
+  "aboutpara": "Hi, I’m Hamad – a Full Stack web developer with over 5+ years of hands-on experience, specializing in React, Next.js, Nodejs and much more. I focus on building modern, responsive, and functional web applications with clean, industry-standard code. My expertise lies in creating reusable components, implementing visually appealing designs, and delivering seamless user experiences. I’ve successfully completed advanced professional projects and have experience collaborating with other developers to build scalable and efficient solutions. With a strong understanding of modern design principles and a passion for functional development, I’m committed to turning ideas into high-performance, user-friendly web applications. Let’s create something amazing together!",
+  "resume": {
+    "tagline": "👋  I'm a Full stack Dev",
+    "description": "I have delivered world-class user experiences to millions of people. Well-versed with React,Next,Javascript,Node Js and most of the Web frameworks.",
+    "experiences": [
+      {
+        "id": "1",
+        "dates": "March 2022",
+        "type": "Freelance",
+        "position": "Frontend Engineer",
+        "bullets": "Worked on the frontend of a 4devari Web application build with Next.js"
+      },
+      {
+        "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
+        "dates": "July 2023",
+        "type": "Freelance",
+        "position": "Frontend Engineer",
+        "bullets": "Worked on the frontend of a Facing North application build with Next.js"
+      }
+    ],
+    "education": {
+      "universityName": "Virtual University",
+      "universityDate": "2020-2024",
+      "universityPara": "BSCS"
+    },
+    "languages": ["Javascript", "HTML5", "CSS"],
+    "frameworks": ["React", "Next Js", "NodeJs ", "Express Js"],
+    "others": [
+      "Sass",
+      "Redux Toolkit",
+      "Mongo DB",
+      "React Bootstrap",
+      "Material UI",
+      "RESTful APIs"
+    ]
+  }
+}
