@@ -27,7 +27,7 @@
       "id": "1",
       "title": "E-Commerce Platform",
       "description": "A modern health and wellness e-commerce platform designed to deliver a seamless shopping experience. The website features optimized product browsing, secure checkout, and responsive design, enabling customers to explore premium supplements.",
-      "imageSrc": "https://nutrian.uk/cdn/shop/files/preview-2.png",
+      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214947/k2u4ufjubnlxwi2hlh7s.webp",
       "url": "https://nutrian.uk/"
     },
     {
@@ -48,28 +48,28 @@
       "id": "4",
       "title": "Nexews",
       "description": "A cutting-edge news platform built with Next.js for the frontend and Strapi for backend content management. The website ensures a seamless browsing experience while maintaining robust functionality for delivering real-time news updates.",
-      "imageSrc": "https://www.hmdofficials.com/static/media/nexews.7a7f47748f37317398e4.JPG",
+      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214948/qp7qw7psadq844ftbzva.jpg",
       "url": "https://nexews.vercel.app/"
     },
     {
       "id": "5",
       "title": "Modern Hiring & Recruitment Platform",
       "description": "A professional recruitment platform designed to connect businesses with top talent. The system provides streamlined job listings, candidate applications, and efficient employer dashboards to simplify the hiring process.",
-      "imageSrc": "https://workfinity.vercel.app/meta-img.png",
+      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214948/uqx1vbkeqd7vfsfga5ro.png",
       "url": "https://work-finity.com/"
     },
     {
       "id": "6",
       "title": "Alpha Cards",
       "description": "Alpha Cards is an interactive online platform built with React.js, designed for creating custom cards with ease and creativity.",
-      "imageSrc": "https://www.hmdofficials.com/static/media/7.3fb3b88da7adac2105a0.JPG",
+      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214947/ap3uf149cng2wpfj42tx.jpg",
       "url": "https://get-alpha-cards-online.netlify.app/"
     },
     {
       "id": "4bc81295-a16d-40ad-8786-f01a1929637d",
       "title": "4Devari",
       "description": "A real estate platform inspired by Zameen dot com, built using the MENN stack (MongoDB, Express, Node.js, and Next.js). This platform provides a seamless experience for property listings, searches, and user interactions, offering an efficient solution for real estate needs.",
-      "imageSrc": "https://www.hmdofficials.com/static/media/4devari.a0293744c7e8f8b745da.JPG",
+      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214947/vfmbkmoigujqiakljbf9.jpg",
       "url": "https://zilaay-front.vercel.app/"
     }
   ],
