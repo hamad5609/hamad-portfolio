@@ -235,3 +235,5 @@ body {
 .project-inner{width:min(560px,calc(100vw - 4rem));border:1px solid rgba(148,163,184,.28);border-radius:1.25rem;overflow:hidden;background:#0a0a0a}
 .span-3 .project-inner,.span-4 .project-inner{width:min(400px,calc(100vw - 4rem))}
 @media(max-width:860px){.project-card,.span-6{min-height:430px}.project-inner{width:calc(100vw - 4rem)}}
+.span-3 .project-inner{width:min(295px,calc(100vw - 4rem))}
+.span-4 .project-inner{width:min(400px,calc(100vw - 4rem))}
