@@ -247,3 +247,8 @@ html,body{overflow-x:hidden;max-width:100%}
 .span-3 .project-inner{width:min(295px,100%)}
 .span-4 .project-inner{width:min(400px,100%)}
 @media(max-width:860px){.project-inner,.span-3 .project-inner,.span-4 .project-inner,.span-6 .project-inner{width:min(420px,calc(100vw - 3rem))}.projects-grid{gap:1rem}}
+.projects-grid{align-items:start}
+.span-6 .project-inner{width:min(620px,100%)}
+.span-3 .project-inner{width:min(300px,100%)}
+.span-4 .project-inner{width:min(410px,100%)}
+@media(max-width:860px){.project-inner,.span-3 .project-inner,.span-4 .project-inner,.span-6 .project-inner{width:min(420px,calc(100vw - 3rem))}}
