@@ -114,7 +114,7 @@ export default function Home() {
 
         <section className="highlights-strip">
           <div><strong>5+ years</strong><span>Building products</span></div>
-          <div><strong>9 products</strong><span>Featured below</span></div>
+          <div><strong>20+</strong><span>Featured products</span></div>
           <div><strong>End-to-end</strong><span>Scratch to deployment</span></div>
           <div><strong>AI-ready</strong><span>Automation &amp; integrations</span></div>
         </section>
