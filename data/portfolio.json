@@ -1,15 +1,19 @@
 {
-  "name": "Hamad.H",
+  "name": "Hamad Hameed",
   "headerTaglineOne": "Hello 👋",
-  "headerTaglineTwo": "I'm Hamad Hameed - curious",
-  "headerTaglineThree": "Full Stack Dev",
-  "headerTaglineFour": " based in Lahore, Pakistan",
+  "headerTaglineTwo": "I'm Hamad Hameed",
+  "headerTaglineThree": "Senior Full-Stack Engineer",
+  "headerTaglineFour": "I build scalable SaaS & AI-powered products",
   "showCursor": true,
   "showBlog": true,
   "darkMode": true,
   "showResume": true,
   "socials": [
-    { "id": "1", "title": "Github", "link": "https://github.com/hamad5609" },
+    {
+      "id": "1",
+      "title": "Github",
+      "link": "https://github.com/hamad5609"
+    },
     {
       "id": "2",
       "title": "LinkedIn",
@@ -20,9 +24,27 @@
       "title": "WhatsApp",
       "link": "https://api.whatsapp.com/send/?phone=923326616636&text&type=phone_number&app_absent=0"
     },
-    { "id": "5", "title": "Email", "link": "mailto:hheview@gmail.com" }
+    {
+      "id": "5",
+      "title": "Email",
+      "link": "mailto:hheview@gmail.com"
+    }
   ],
   "projects": [
+    {
+      "id": "propitive",
+      "title": "Propitive — AI-Powered Property Management",
+      "description": "AI platform for property management agencies. Its AI assistant, Sage, answers tenant messages, qualifies and scores landlord leads, escalates sensitive cases with full context, and logs every interaction. Built end-to-end, from scratch to deployment.",
+      "imageSrc": "https://propitive.com/images/propitive-dashbaord.png",
+      "url": "https://propitive.com/"
+    },
+    {
+      "id": "focus",
+      "title": "Focus — HR Management Platform",
+      "description": "HR management platform with an analytics dashboard covering employees, attendance, recruitment, projects, inventory, documents, accounting, payroll, and financial reports. Built end-to-end, from scratch to deployment.",
+      "imageSrc": "https://focushrm.com/logo.png",
+      "url": "https://focushrm.com"
+    },
     {
       "id": "1",
       "title": "E-Commerce Platform",
@@ -31,16 +53,9 @@
       "url": "https://nutrian.uk/"
     },
     {
-      "id": "2",
-      "title": "Facing North",
-      "description": "A fast and optimized travel website crafted with Next.js to deliver exceptional performance and usability. Designed for travel enthusiasts, this platform provides a user-friendly interface for exploring and booking travel destinations effortlessly.",
-      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214393/efmjznrm4lcyo3rea43g.jpg",
-      "url": "https://facingnorthtravels.com/"
-    },
-    {
       "id": "3",
       "title": "Scatbags",
-      "description": "High-performance eCommerce site for Scat Bags using modern web technologies, built with React and Next Js 15. Focused on clean UI/UX, seamless navigation, and optimized product browsing experience tailored for outdoor enthusiasts.",
+      "description": "High-performance eCommerce site for Scat Bags using modern web technologies, built with React and Next.js 15. Focused on clean UI/UX, seamless navigation, and optimized product browsing experience tailored for outdoor enthusiasts.",
       "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1744733619/tgejkff4kvwnzqcq7r7x.png",
       "url": "https://www.scatbags.com.au/"
     },
@@ -59,6 +74,13 @@
       "url": "https://work-finity.com/"
     },
     {
+      "id": "2",
+      "title": "Facing North",
+      "description": "A fast and optimized travel website crafted with Next.js to deliver exceptional performance and usability. Designed for travel enthusiasts, this platform provides a user-friendly interface for exploring and booking travel destinations effortlessly.",
+      "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214393/efmjznrm4lcyo3rea43g.jpg",
+      "url": "https://facingnorthtravels.com/"
+    },
+    {
       "id": "6",
       "title": "Alpha Cards",
       "description": "Alpha Cards is an interactive online platform built with React.js, designed for creating custom cards with ease and creativity.",
@@ -68,7 +90,7 @@
     {
       "id": "4bc81295-a16d-40ad-8786-f01a1929637d",
       "title": "4Devari",
-      "description": "A real estate platform inspired by Zameen dot com, built using the MENN stack (MongoDB, Express, Node.js, and Next.js). This platform provides a seamless experience for property listings, searches, and user interactions, offering an efficient solution for real estate needs.",
+      "description": "A real estate platform inspired by Zameen dot com, built using the MongoDB, Express, Node.js, and Next.js stack (MongoDB, Express, Node.js, and Next.js). This platform provides a seamless experience for property listings, searches, and user interactions, offering an efficient solution for real estate needs.",
       "imageSrc": "https://res.cloudinary.com/dguh6qtem/image/upload/v1784214947/vfmbkmoigujqiakljbf9.jpg",
       "url": "https://zilaay-front.vercel.app/"
     }
@@ -76,53 +98,60 @@
   "services": [
     {
       "id": "1",
-      "title": "Custom Front-End Development",
-      "description": "I have build many dynamic, interactive, and scalable web applications tailored to client needs."
+      "title": "SaaS Development",
+      "description": "Multi-tenant SaaS platforms, dashboards, and internal tools built end-to-end, from database design and APIs to deployment."
     },
     {
       "id": "2",
-      "title": "Responsive Design",
-      "description": "I ensure every application works seamlessly across all devices, from desktops to mobile."
+      "title": "AI Automation & Integrations",
+      "description": "AI-powered features and automations integrated into real products, with validation, timeouts, and clear fallbacks."
     },
     {
       "id": "3",
-      "title": "Dynamic UIs",
-      "description": " I create interactive and reusable components to build scalable web applications."
+      "title": "Full-Stack Web Development",
+      "description": "Production-grade web applications with React, Next.js, Node.js, and NestJS, built from scratch to deployment."
     },
     {
       "id": "4",
+      "title": "API Development",
+      "description": "Scalable REST APIs, authentication, payments, and third-party integrations designed for reliability and growth."
+    },
+    {
+      "id": "5",
       "title": "Performance Optimization",
-      "description": "I focus on speed and efficiency to give users the best experience possible."
+      "description": "Faster queries, caching, and frontend performance work that makes products feel instant for users."
     },
     {
-      "id": "ad7773c8-250a-4ebd-a15a-1164b7c98a91",
-      "title": "API Integration",
-      "description": "Connecting front-end interfaces to REST or GraphQL APIs for real-time functionality."
-    },
-    {
-      "id": "294e37ab-6a1b-4240-849a-13415e6ec993",
-      "title": "Modern Styling",
-      "description": "I work with tools like Tailwind CSS, Material UI, and custom CSS for clean and modern designs."
+      "id": "6",
+      "title": "Cloud & Deployment",
+      "description": "Docker, AWS, and CI/CD pipelines that ship securely and keep production stable."
     }
   ],
-  "aboutpara": "Hi, I’m Hamad – a Full Stack web developer with over 5+ years of hands-on experience, specializing in React, Next.js, Nodejs and much more. I focus on building modern, responsive, and functional web applications with clean, industry-standard code. My expertise lies in creating reusable components, implementing visually appealing designs, and delivering seamless user experiences. I’ve successfully completed advanced professional projects and have experience collaborating with other developers to build scalable and efficient solutions. With a strong understanding of modern design principles and a passion for functional development, I’m committed to turning ideas into high-performance, user-friendly web applications. Let’s create something amazing together!",
+  "aboutpara": "Senior Full-Stack Engineer with 5+ years building scalable SaaS platforms, dashboards, and AI-powered products with React, Next.js, Node.js, and NestJS. I help startups and product teams ship fast, secure, production-grade web applications, from database design and APIs to deployment on AWS. My work includes multi-tenant SaaS, payments, real-time features, and AI integrations. Open to senior full-stack roles and contract projects, including remote collaborations. Let's build something impactful.",
   "resume": {
-    "tagline": "👋  I'm a Full stack Dev",
-    "description": "I have delivered world-class user experiences to millions of people. Well-versed with React,Next,Javascript,Node Js and most of the Web frameworks.",
+    "tagline": "Senior Full-Stack Engineer | SaaS & AI-powered products",
+    "description": "Senior Full-Stack Engineer with 5+ years building scalable SaaS platforms, dashboards, and AI-powered products with React, Next.js, Node.js, and NestJS. Open to senior full-stack roles and contract projects.",
     "experiences": [
       {
-        "id": "1",
-        "dates": "March 2022",
-        "type": "Freelance",
-        "position": "Frontend Engineer",
-        "bullets": "Worked on the frontend of a 4devari Web application build with Next.js"
+        "id": "mdsol",
+        "dates": "Jan 2024 - Present",
+        "type": "MDSol Technologies",
+        "position": "Full Stack Engineer",
+        "bullets": "Build multi-tenant SaaS platforms with Stripe payments, real-time functionality, and AI-powered tools using OpenAI APIs. Mentor developers and ship with AWS, Docker, and CI/CD."
       },
       {
-        "id": "d495c23b-4f65-479a-9b8a-cfbc1c089725",
-        "dates": "July 2023",
+        "id": "dewbyte",
+        "dates": "Jan 2021 - Dec 2023",
+        "type": "DewByte",
+        "position": "Full Stack Developer",
+        "bullets": "Built MERN and Next.js applications, REST APIs, e-commerce platforms, and dashboards with OAuth/JWT authentication, Redis caching, and query optimization."
+      },
+      {
+        "id": "freelance",
+        "dates": "2022 - 2023",
         "type": "Freelance",
         "position": "Frontend Engineer",
-        "bullets": "Worked on the frontend of a Facing North application build with Next.js"
+        "bullets": "Built Next.js frontends for Facing North, a travel platform, and 4Devari, a real estate platform."
       }
     ],
     "education": {
@@ -130,15 +159,34 @@
       "universityDate": "2020-2024",
       "universityPara": "BSCS"
     },
-    "languages": ["Javascript", "HTML5", "CSS"],
-    "frameworks": ["React", "Next Js", "NodeJs ", "Express Js"],
+    "languages": [
+      "TypeScript",
+      "JavaScript",
+      "HTML5",
+      "CSS"
+    ],
+    "frameworks": [
+      "React",
+      "Next.js",
+      "Node.js",
+      "NestJS",
+      "Express.js"
+    ],
     "others": [
-      "Sass",
-      "Redux Toolkit",
-      "Mongo DB",
-      "React Bootstrap",
-      "Material UI",
-      "RESTful APIs"
+      "PostgreSQL",
+      "MongoDB",
+      "Redis",
+      "Prisma",
+      "Docker",
+      "AWS",
+      "REST APIs",
+      "Tailwind CSS",
+      "Stripe",
+      "BullMQ",
+      "CI/CD",
+      "OAuth",
+      "OpenAI API",
+      "AI Integrations"
     ]
   }
 }
