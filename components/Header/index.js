@@ -92,16 +92,15 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                 </div>
               ) : (
                 <div className="mobile-menu-links">
-                  <Button onClick={() => router.push("/")} classes="first:ml-1">
+                  <button onClick={() => { close(); router.push("/"); }}>
                     Home
-                  </Button>
+                  </button>
                   {/* {showBlog && (
                     <Button onClick={() => router.push("/blog")}>Blog</Button>
                   )} */}
                   {showResume && (
-                    <Button
-                      onClick={() => router.push("/resume")}
-                      classes="first:ml-1"
+                    <button
+                      onClick={() => { close(); router.push("/resume"); }}
                     >
                       Resume
                     </button>
@@ -131,8 +130,10 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
         </h1>
         {!isBlog ? (
           <div className="flex">
-            <button onClick={() => { close(); setTimeout(() => document.getElementById("services")?.scrollIntoView({behavior:"smooth"}), 80); }}>Services</button><button onClick={() => { close(); setTimeout(() => document.getElementById("work")?.scrollIntoView({behavior:"smooth"}), 80); }}>Work</button>
-            <button onClick={() => { close(); setTimeout(() => document.getElementById("experience")?.scrollIntoView({behavior:"smooth"}), 80); }}>Experience</button><button onClick={() => { close(); setTimeout(() => document.getElementById("faq")?.scrollIntoView({behavior:"smooth"}), 80); }}>FAQ</button>
+            <Button onClick={() => document.getElementById("services")?.scrollIntoView({ behavior: "smooth" })}>Services</Button>
+            <Button onClick={handleWorkScroll}>Work</Button>
+            <Button onClick={handleAboutScroll}>Experience</Button>
+            <Button onClick={() => document.getElementById("faq")?.scrollIntoView({ behavior: "smooth" })}>FAQ</Button>
             {/* {showBlog && (
               <Button
                 onClick={(e) => {
