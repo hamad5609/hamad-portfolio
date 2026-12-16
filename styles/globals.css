@@ -223,3 +223,5 @@ body {
 .mobile-menu-links{display:flex;flex-direction:column;justify-content:center;flex:1;gap:.4rem}
 .mobile-menu-links button{font-family:"Sora",sans-serif;font-size:clamp(2rem,10vw,3rem);font-weight:800;text-align:left;padding:.45rem 0;color:#fff;background:transparent}
 .mobile-menu-links button:hover{background:transparent;color:#f0abfc;transform:translateX(6px)}
+
+/* mobile menu close and scroll */
