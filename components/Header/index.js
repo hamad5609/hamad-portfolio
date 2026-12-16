@@ -24,7 +24,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
   return (
     <>
       <Popover className="block tablet:hidden mt-5">
-        {({ open }) => (
+        {({ open, close }) => (
           <>
             <div className="flex items-center justify-between p-2 laptop:p-0">
               <h1
@@ -77,22 +77,18 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
               </div>
               {!isBlog ? (
                 <div className="mobile-menu-links">
-                  <Button onClick={() => router.push("/#services")}>Services</Button><Button onClick={handleWorkScroll}>Work</Button>
-                  <Button onClick={handleAboutScroll}>Experience</Button><Button onClick={() => router.push("/#faq")}>FAQ</Button>
+                  <button onClick={() => { close(); setTimeout(() => document.getElementById("services")?.scrollIntoView({behavior:"smooth"}), 80); }}>Services</button><button onClick={() => { close(); setTimeout(() => document.getElementById("work")?.scrollIntoView({behavior:"smooth"}), 80); }}>Work</button>
+                  <button onClick={() => { close(); setTimeout(() => document.getElementById("experience")?.scrollIntoView({behavior:"smooth"}), 80); }}>Experience</button><button onClick={() => { close(); setTimeout(() => document.getElementById("faq")?.scrollIntoView({behavior:"smooth"}), 80); }}>FAQ</button>
                   {/* {showBlog && (
                     <Button onClick={() => router.push("/blog")}>Blog</Button>
                   )} */}
                   {showResume && (
-                    <Button onClick={() => router.push("/resume")}>
+                    <button onClick={() => { close(); router.push("/resume"); }}>
                       Resume
-                    </Button>
+                    </button>
                   )}
 
-                  <Button
-                    onClick={() => window.open("mailto:hheview@gmail.com")}
-                  >
-                    Contact
-                  </Button>
+                  <button onClick={() => { close(); window.open("mailto:hheview@gmail.com"); }}>Contact</button>
                 </div>
               ) : (
                 <div className="mobile-menu-links">
@@ -108,14 +104,10 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                       classes="first:ml-1"
                     >
                       Resume
-                    </Button>
+                    </button>
                   )}
 
-                  <Button
-                    onClick={() => window.open("mailto:hheview@gmail.com")}
-                  >
-                    Contact
-                  </Button>
+                  <button onClick={() => { close(); window.open("mailto:hheview@gmail.com"); }}>Contact</button>
                 </div>
               )}
             </Popover.Panel>
@@ -139,8 +131,8 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
         </h1>
         {!isBlog ? (
           <div className="flex">
-            <Button onClick={() => router.push("/#services")}>Services</Button><Button onClick={handleWorkScroll}>Work</Button>
-            <Button onClick={handleAboutScroll}>Experience</Button><Button onClick={() => router.push("/#faq")}>FAQ</Button>
+            <button onClick={() => { close(); setTimeout(() => document.getElementById("services")?.scrollIntoView({behavior:"smooth"}), 80); }}>Services</button><button onClick={() => { close(); setTimeout(() => document.getElementById("work")?.scrollIntoView({behavior:"smooth"}), 80); }}>Work</button>
+            <button onClick={() => { close(); setTimeout(() => document.getElementById("experience")?.scrollIntoView({behavior:"smooth"}), 80); }}>Experience</button><button onClick={() => { close(); setTimeout(() => document.getElementById("faq")?.scrollIntoView({behavior:"smooth"}), 80); }}>FAQ</button>
             {/* {showBlog && (
               <Button
                 onClick={(e) => {
