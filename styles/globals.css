@@ -214,3 +214,5 @@ body {
 @media(max-width:620px){.sample-container{padding-left:.75rem;padding-right:.75rem}}
 
 @media(max-width:860px){.span-6{min-height:0}.span-6 .project-imgwrap{aspect-ratio:16/9}}
+
+/* container 1320, mobile featured height fix */
