@@ -39,7 +39,6 @@ function ProjectCard({ project, span }) {
       className={`project-card span-${span}`}
       onMouseMove={tilt}
       onMouseLeave={reset}
-      onClick={() => window.open(project.url)}
     >
       <span className="project-pin">{domain}</span>
       <div className="project-imgwrap">
@@ -50,7 +49,7 @@ function ProjectCard({ project, span }) {
         <p>{project.description}</p>
         <div className="project-meta">
           <span>{projectMeta[project.id] || "Full-Stack Development"}</span>
-          <span className="project-view">View ↗</span>
+          <a className="project-view" href={project.url} target="_blank" rel="noreferrer">View ↗</a>
         </div>
       </div>
     </article>

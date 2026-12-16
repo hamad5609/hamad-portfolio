@@ -153,7 +153,7 @@ body {
 .service-num{font-family:"Sora",sans-serif;font-weight:800;background:linear-gradient(135deg,#f86bdf,#6b6bf8);-webkit-background-clip:text;background-clip:text;color:transparent}
 .service-item h3{font-size:1.2rem;font-weight:700}.service-item p{opacity:.7;margin-top:.4rem}
 .projects-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.25rem}
-.project-card{position:relative;border:1px solid rgba(148,163,184,.28);border-radius:1.25rem;overflow:hidden;background:rgba(148,163,184,.05);cursor:pointer;transition:transform .2s ease,border-color .2s}
+.project-card{position:relative;cursor:default;border:1px solid rgba(148,163,184,.28);border-radius:1.25rem;overflow:hidden;background:rgba(148,163,184,.05);transition:transform .2s ease,border-color .2s}
 .project-card:hover{border-color:rgba(248,107,223,.55)}
 .span-6{grid-column:span 6;min-height:478px}.span-3{grid-column:span 3}.span-4{grid-column:span 4}
 .project-pin{position:absolute;top:.9rem;left:50%;transform:translate(-50%,-8px);opacity:0;transition:.25s;z-index:2;background:#111827;color:#fff;border:1px solid rgba(103,232,249,.6);padding:.35rem .8rem;border-radius:999px;font-size:.8rem;white-space:nowrap}
@@ -225,3 +225,6 @@ body {
 .mobile-menu-links button:hover{background:transparent;color:#f0abfc;transform:translateX(6px)}
 
 /* mobile menu close and scroll */
+
+.project-view{cursor:pointer;border:1px solid rgba(148,163,184,.4);border-radius:999px;padding:.35rem .9rem}
+.project-view:hover{background:linear-gradient(135deg,#f86bdf,#6b6bf8);color:#fff;border-color:transparent}
