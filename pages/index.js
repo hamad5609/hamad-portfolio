@@ -88,14 +88,14 @@ export default function Home() {
         <meta property="og:title" content="Hamad Hameed ☕ — Senior Full-Stack Engineer | SaaS & AI Products" />
         <meta property="og:description" content="5+ years building scalable SaaS platforms and AI-powered products, from scratch to deployment. Open to senior roles & contract work." />
         <meta property="og:url" content="https://hamadportfolio.vercel.app/" />
-        <meta property="og:image" content="https://hamadportfolio.vercel.app/og-image.jpg" />
+        <meta property="og:image" content="https://hamadportfolio.vercel.app/api/og-image" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="Hamad Hameed — Senior Full-Stack Engineer, SaaS and AI products" />
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content="Hamad Hameed ☕ — Senior Full-Stack Engineer | SaaS & AI Products" />
         <meta name="twitter:description" content="5+ years building scalable SaaS platforms and AI-powered products, from scratch to deployment." />
-        <meta name="twitter:image" content="https://hamadportfolio.vercel.app/og-image.jpg" />
+        <meta name="twitter:image" content="https://hamadportfolio.vercel.app/api/og-image" />
         <link rel="canonical" href="https://hamadportfolio.vercel.app/" />
       </Head>
       <div className="gradient-circle"></div>
