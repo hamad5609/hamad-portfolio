@@ -77,8 +77,8 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
             >
               {!isBlog ? (
                 <div className="grid grid-cols-1">
-                  <Button onClick={handleWorkScroll}>Work</Button>
-                  <Button onClick={handleAboutScroll}>Experience</Button>
+                  <Button onClick={() => router.push("/#services")}>Services</Button><Button onClick={handleWorkScroll}>Work</Button>
+                  <Button onClick={handleAboutScroll}>Experience</Button><Button onClick={() => router.push("/#faq")}>FAQ</Button>
                   {/* {showBlog && (
                     <Button onClick={() => router.push("/blog")}>Blog</Button>
                   )} */}
@@ -139,8 +139,8 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
         </h1>
         {!isBlog ? (
           <div className="flex">
-            <Button onClick={handleWorkScroll}>Work</Button>
-            <Button onClick={handleAboutScroll}>Experience</Button>
+            <Button onClick={() => router.push("/#services")}>Services</Button><Button onClick={handleWorkScroll}>Work</Button>
+            <Button onClick={handleAboutScroll}>Experience</Button><Button onClick={() => router.push("/#faq")}>FAQ</Button>
             {/* {showBlog && (
               <Button
                 onClick={(e) => {

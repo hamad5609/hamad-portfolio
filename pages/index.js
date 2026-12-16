@@ -1,24 +1,63 @@
 import { useRef } from "react";
 import Header from "../components/Header";
-import ServiceCard from "../components/ServiceCard";
 import Socials from "../components/Socials";
-// import WorkCard from "../components/WorkCard";
 import { useIsomorphicLayoutEffect } from "../utils";
 import { stagger } from "../animations";
 import Footer from "../components/Footer";
 import Head from "next/head";
-import Button from "../components/Button";
-import Link from "next/link";
 import Cursor from "../components/Cursor";
-
-// Local Data
 import data from "../data/portfolio.json";
-import { AnimatedPinDemo } from "../components/card";
 import List from "../components/TechTag/tag";
 import BackToTop from "../components/BackTop/btn";
 
+const projectMeta = {
+  propitive: "AI · SaaS · Property Management",
+  focus: "HRM · Dashboard · SaaS",
+  1: "E-Commerce · Health & Wellness",
+  3: "React · Next.js 15 · eCommerce",
+  4: "Next.js · Strapi · News",
+  5: "Recruitment · SaaS · Dashboards",
+  2: "Next.js · Travel",
+  6: "React.js · Custom Cards",
+  "4bc81295-a16d-40ad-8786-f01a1929637d": "MongoDB · Express · Node.js · Next.js",
+};
+
+function ProjectCard({ project, span }) {
+  const tilt = (e) => {
+    const el = e.currentTarget;
+    const r = el.getBoundingClientRect();
+    const x = ((e.clientX - r.left) / r.width - 0.5) * 10;
+    const y = ((e.clientY - r.top) / r.height - 0.5) * -10;
+    el.style.transform = `perspective(900px) rotateX(${y}deg) rotateY(${x}deg)`;
+  };
+  const reset = (e) => {
+    e.currentTarget.style.transform = "";
+  };
+  const domain = project.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
+  return (
+    <article
+      className={`project-card span-${span}`}
+      onMouseMove={tilt}
+      onMouseLeave={reset}
+      onClick={() => window.open(project.url)}
+    >
+      <span className="project-pin">{domain}</span>
+      <div className="project-imgwrap">
+        <img src={project.imageSrc} alt={`${project.title} screenshot`} />
+      </div>
+      <div className="project-body">
+        <h3>{project.title}</h3>
+        <p>{project.description}</p>
+        <div className="project-meta">
+          <span>{projectMeta[project.id] || "Full-Stack Development"}</span>
+          <span className="project-view">View ↗</span>
+        </div>
+      </div>
+    </article>
+  );
+}
+
 export default function Home() {
-  // Ref
   const workRef = useRef();
   const aboutRef = useRef();
   const textOne = useRef();
@@ -26,22 +65,7 @@ export default function Home() {
   const textThree = useRef();
   const textFour = useRef();
 
-  // Handling Scroll
-  const handleWorkScroll = () => {
-    window.scrollTo({
-      top: workRef.current.offsetTop,
-      left: 0,
-      behavior: "smooth",
-    });
-  };
-
-  const handleAboutScroll = () => {
-    window.scrollTo({
-      top: aboutRef.current.offsetTop,
-      left: 0,
-      behavior: "smooth",
-    });
-  };
+  const scrollTo = (ref) => window.scrollTo({ top: ref.current.offsetTop, behavior: "smooth" });
 
   useIsomorphicLayoutEffect(() => {
     stagger(
@@ -51,185 +75,186 @@ export default function Home() {
     );
   }, []);
 
+  const spans = [6, 6, 3, 3, 3, 3, 4, 4, 4];
+
   return (
     <div className={`relative ${data.showCursor && "cursor-none"}`}>
       {data.showCursor && <Cursor />}
       <Head>
-        <title>{data.name} ☕︎</title>
+        <title>{data.name} — Senior Full-Stack Engineer</title>
+        <meta name="description" content="Senior Full-Stack Engineer building scalable SaaS and AI-powered products with React, Next.js, Node.js, and NestJS." />
       </Head>
-
       <div className="gradient-circle"></div>
       <div className="gradient-circle-bottom"></div>
 
-      <div className="container mx-auto mb-10">
+      <div className="container sample-container mx-auto mb-10">
         <Header
-          handleWorkScroll={handleWorkScroll}
-          handleAboutScroll={handleAboutScroll}
+          handleWorkScroll={() => scrollTo(workRef)}
+          handleAboutScroll={() => scrollTo(aboutRef)}
         />
-        <div className="laptop:mt-20 mt-10">
-          <div className="mt-5">
-            <h1
-              ref={textOne}
-              className="text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl p-1 tablet:p-2 text-bold w-4/5 mob:w-full laptop:w-4/5"
-            >
-              {data.headerTaglineOne}
-            </h1>
-            <h1
-              ref={textTwo}
-              className="text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl p-1 tablet:p-2 text-bold w-full laptop:w-4/5"
-            >
-              {data.headerTaglineTwo}
-            </h1>
-            <h1
-              ref={textThree}
-              className="text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl p-1 tablet:p-2 text-bold w-full laptop:w-4/5"
-            >
-              {data.headerTaglineThree}
-            </h1>
-            <h1
-              ref={textFour}
-              className="text-3xl tablet:text-6xl laptop:text-6xl laptopl:text-8xl p-1 tablet:p-2 text-bold w-full laptop:w-4/5"
-            >
-              {data.headerTaglineFour}
-            </h1>
-          </div>
 
-          <Socials className="mt-2 laptop:mt-5" />
-          <div className="mt-6 flex flex-wrap gap-3">
-            <span className="snapshot-chip">5+ years experience</span>
-            <span className="snapshot-chip">SaaS &amp; AI products</span>
-            <span className="snapshot-chip">React · Next.js · Node.js · NestJS</span>
-            <span className="snapshot-chip">Open to roles &amp; contracts</span>
+        <section className="hero-grid">
+          <div>
+            <p className="availability"><span className="avail-dot"></span> Open to senior roles &amp; contract work</p>
+            <h1 ref={textOne} className="hero-line">{data.headerTaglineOne}</h1>
+            <h1 ref={textTwo} className="hero-line">{data.headerTaglineTwo}</h1>
+            <h1 ref={textThree} className="hero-line">{data.headerTaglineThree} —</h1>
+            <h1 ref={textFour} className="hero-line">{data.headerTaglineFour}.</h1>
+            <Socials className="mt-6" />
           </div>
-        </div>
-        <div className="mt-20 laptop:mt-30 p-2 laptop:p-0">
-          <h1 className="my-8 tablet:m-8 mt-[30px] text-3xl uppercase section-heading  opacity-80">
-            Services.
-          </h1>
-          <div className="mt-5 tablet:m-10 grid grid-cols-1 laptop:grid-cols-2 gap-6">
-            {data.services.map((service, index) => (
-              <ServiceCard
-                key={index}
-                name={service.title}
-                description={service.description}
-              />
-            ))}
-          </div>
-        </div>
-        <div className="mt-20 laptop:mt-30 p-2 laptop:p-0" ref={workRef}>
-          {/* <h1 className="text-2xl text-bold">Work.</h1> */}
-          <h1 className="my-8 mb-0 tablet:m-8 ta mt-[30px] text-3xl uppercase section-heading  opacity-80">
-            Projects.
-          </h1>
+          <aside className="snapshot-card">
+            <h2>Profile snapshot</h2>
+            <dl>
+              <div><dt>Experience</dt><dd>5+ years</dd></div>
+              <div><dt>Core stack</dt><dd>Next.js · NestJS · React</dd></div>
+              <div><dt>Focus</dt><dd>SaaS · AI · APIs</dd></div>
+              <div><dt>Delivery</dt><dd>Scratch to deployment</dd></div>
+            </dl>
+          </aside>
+        </section>
 
-          {/* <div className="mt-5 laptop:mt-10 grid grid-cols-1 tablet:grid-cols-2 laptop:grid-cols-3 gap-2"> */}
-          <div className="mt-5 tablet:px-10 flex flex-wrap gap-2 laptop:gap-x-5 desktop:gap-x-2 justify-center items-center">
-            {data.projects.map((project) => (
-              <AnimatedPinDemo
-                key={project.id}
-                img={project.imageSrc}
-                name={project.title}
-                description={project.description}
-                onClick={() => window.open(project.url)}
-                projectUrl={project.url}
-              />
-            ))}
-          </div>
-        </div>
+        <section className="highlights-strip">
+          <div><strong>5+ years</strong><span>Building products</span></div>
+          <div><strong>9 products</strong><span>Featured below</span></div>
+          <div><strong>End-to-end</strong><span>Scratch to deployment</span></div>
+          <div><strong>AI-ready</strong><span>Automation &amp; integrations</span></div>
+        </section>
 
-        {/* This button should not go into production */}
-        {/* {process.env.NODE_ENV === "development" && (
-          <div className="fixed bottom-5 right-5">
-            <Link href="/edit" className="cursor-none link">
-              <Button type="primary">Edit Data</Button>
-            </Link>
-          </div>
-        )} */}
-        <BackToTop />
-        <div
-          className="mt-[50px] laptop:mt-[80px] p-2 laptop:p-0"
-          ref={aboutRef}
-        >
-          <h1 className="my-8 tablet:m-8 mt-[30px] text-3xl uppercase section-heading opacity-80">
-            Experience.
-          </h1>
-          <p className="tablet:m-8 text-sm tablet:text-lg laptop:text-xl opacity-70 poppins-light w-fit tablet:w-[calc(90%-30px)]">
-            {data.aboutpara}
-          </p>
-          <div className="mt-8 tablet:m-8 grid grid-cols-1 laptop:grid-cols-3 gap-6">
-            {data.resume.experiences.map((exp) => (
-              <div key={exp.id} className="info-card">
-                <p className="text-sm opacity-60">{exp.dates}</p>
-                <h3 className="mt-2 text-xl font-bold">{exp.position}</h3>
-                <p className="opacity-80">{exp.type}</p>
-                <p className="mt-3 opacity-70">{exp.bullets}</p>
+        <section id="services" className="sample-section">
+          <h1 className="section-heading sample-heading">Services.</h1>
+          <div className="services-grid">
+            {data.services.map((service, i) => (
+              <div key={service.id} className="service-item">
+                <span className="service-num">{String(i + 1).padStart(2, "0")}</span>
+                <div>
+                  <h3>{service.title}</h3>
+                  <p>{service.description}</p>
+                </div>
               </div>
             ))}
           </div>
-          <p className="tablet:m-8 mt-6 opacity-70">
-            Education: {data.resume.education.universityPara},{" "}
-            {data.resume.education.universityName} (
-            {data.resume.education.universityDate})
-          </p>
-        </div>
+        </section>
 
-        <div className="mt-20 laptop:mt-30 p-2 laptop:p-0">
-          <h1 className="my-8 tablet:m-8 mt-[30px] text-3xl uppercase section-heading opacity-80">
-            Why Teams Hire Me.
-          </h1>
-          <div className="mt-5 tablet:m-10 grid grid-cols-1 laptop:grid-cols-3 gap-6">
-            <div className="info-card"><h3 className="text-xl font-bold">End-to-end ownership</h3><p className="mt-3 opacity-70">From database design and APIs to frontend, deployment, and production support — one engineer, full product.</p></div>
-            <div className="info-card"><h3 className="text-xl font-bold">SaaS &amp; AI focus</h3><p className="mt-3 opacity-70">Multi-tenant SaaS, payments, real-time features, and AI integrations built for real users, not demos.</p></div>
-            <div className="info-card"><h3 className="text-xl font-bold">Fast, secure, scalable</h3><p className="mt-3 opacity-70">Performance, authentication, caching, and clean architecture from day one, so products grow without rewrites.</p></div>
-          </div>
-        </div>
-
-        <div className="mt-20 laptop:mt-30 p-2 laptop:p-0">
-          <h1 className="my-8 tablet:m-8 mt-[30px] text-3xl uppercase section-heading opacity-80">
-            How I Work.
-          </h1>
-          <div className="mt-5 tablet:m-10 grid grid-cols-1 laptop:grid-cols-4 gap-6">
-            <div className="info-card"><h3 className="font-bold">1. Understand</h3><p className="mt-2 opacity-70">Clarify the product, users, and the outcome that matters.</p></div>
-            <div className="info-card"><h3 className="font-bold">2. Build</h3><p className="mt-2 opacity-70">Ship in small, visible steps with clean, production-grade code.</p></div>
-            <div className="info-card"><h3 className="font-bold">3. Launch</h3><p className="mt-2 opacity-70">Deploy with Docker, AWS, and CI/CD, then verify in production.</p></div>
-            <div className="info-card"><h3 className="font-bold">4. Improve</h3><p className="mt-2 opacity-70">Measure, optimize performance, and iterate with real feedback.</p></div>
-          </div>
-        </div>
-
-        <div className="mt-20 laptop:mt-30 p-2 laptop:p-0">
-          <h1 className="my-8 tablet:m-8 mt-[30px] text-3xl uppercase section-heading opacity-80">
-            Tech Stack.
-          </h1>
-          <div className="flex flex-wrap mt-8 tablet:m-8 gap-3">
-            {[
-              ...(data.resume.languages || []),
-              ...(data.resume.frameworks || []),
-              ...(data.resume.others || []),
-            ].map((item, index) => (
-              <List key={index} text={item} />
+        <section id="work" className="sample-section" ref={workRef}>
+          <h1 className="section-heading sample-heading">Projects.</h1>
+          <p className="section-intro">Selected products built end-to-end — Propitive and Focus featured first.</p>
+          <div className="projects-grid">
+            {data.projects.map((project, i) => (
+              <ProjectCard key={project.id} project={project} span={spans[i] || 4} />
             ))}
           </div>
-        </div>
+        </section>
 
-        <div className="mt-20 laptop:mt-30 p-2 laptop:p-0">
-          <h1 className="my-8 tablet:m-8 mt-[30px] text-3xl uppercase section-heading opacity-80">
-            FAQ.
-          </h1>
-          <div className="mt-5 tablet:m-10 grid grid-cols-1 gap-4">
-            <details className="faq-item"><summary>Are you open to full-time roles and contract projects?</summary><p className="mt-3 opacity-70">Yes — senior full-stack roles and contract projects, including remote collaborations.</p></details>
-            <details className="faq-item"><summary>Can you build a product from scratch to deployment?</summary><p className="mt-3 opacity-70">Yes. Most of my featured projects were built end-to-end, from database and APIs to frontend and deployment.</p></details>
-            <details className="faq-item"><summary>Do you add AI features to existing products?</summary><p className="mt-3 opacity-70">Yes — AI integrations and automations with validation, timeouts, and clear fallbacks so they work reliably in production.</p></details>
-            <details className="faq-item"><summary>How do we start?</summary><p className="mt-3 opacity-70">Message me on LinkedIn or WhatsApp with your product idea or role, and we will agree the next step.</p></details>
-          </div>
-          <div className="mt-10 tablet:m-10 text-center">
-            <h2 className="text-2xl section-heading">Let&apos;s build something impactful.</h2>
-            <p className="mt-3 opacity-70">Open to senior full-stack roles and contract projects.</p>
-            <div className="mt-5 flex flex-wrap justify-center gap-4">
-              <a className="snapshot-chip" href="https://www.linkedin.com/in/hamad-hameed-profile/" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
-              <a className="snapshot-chip" href="https://api.whatsapp.com/send/?phone=923326616636" target="_blank" rel="noreferrer">Message on WhatsApp</a>
+        <section id="experience" className="sample-section" ref={aboutRef}>
+          <h1 className="section-heading sample-heading">Experience.</h1>
+          <div className="experience-grid">
+            <div>
+              <p className="experience-copy">{data.aboutpara}</p>
+              <div className="focus-tags">
+                {["Multi-tenant SaaS", "AI integrations", "Payments", "Real-time features", "Performance", "AWS & CI/CD"].map((t) => (
+                  <List key={t} text={t} />
+                ))}
+              </div>
+            </div>
+            <div className="timeline">
+              {data.resume.experiences.map((exp) => (
+                <div key={exp.id} className="timeline-item">
+                  <p className="timeline-dates">{exp.dates}</p>
+                  <h3>{exp.position} · {exp.type}</h3>
+                  <p>{exp.bullets}</p>
+                </div>
+              ))}
+              <div className="timeline-item">
+                <p className="timeline-dates">{data.resume.education.universityDate}</p>
+                <h3>{data.resume.education.universityPara} · {data.resume.education.universityName}</h3>
+              </div>
             </div>
           </div>
-        </div>
+        </section>
+
+        <section className="sample-section">
+          <h1 className="section-heading sample-heading">Why teams hire me.</h1>
+          <div className="value-grid">
+            {[
+              ["End-to-end ownership", "From database design and APIs to frontend, deployment, and production support — one engineer, full product."],
+              ["SaaS & AI focus", "Multi-tenant SaaS, payments, real-time features, and AI integrations built for real users, not demos."],
+              ["Fast, secure, scalable", "Performance, authentication, caching, and clean architecture from day one, so products grow without rewrites."],
+              ["Clear communication", "Small visible steps, honest trade-offs, and steady progress you can actually follow."],
+            ].map(([title, body], i) => (
+              <div key={title} className="value-card">
+                <span className="value-num">{i + 1}</span>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="sample-section">
+          <h1 className="section-heading sample-heading">How I work.</h1>
+          <div className="process-strip">
+            {[
+              ["Understand", "Clarify the product, users, and the outcome that matters."],
+              ["Build", "Ship in small, visible steps with clean, production-grade code."],
+              ["Launch", "Deploy with Docker, AWS, and CI/CD, then verify in production."],
+              ["Improve", "Measure, optimize performance, and iterate with real feedback."],
+            ].map(([title, body], i) => (
+              <div key={title} className="process-step">
+                <span>{i + 1}</span>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section className="sample-section">
+          <h1 className="section-heading sample-heading">Tech stack.</h1>
+          <div className="stack-grid">
+            {[
+              ["Frontend", ["React", "Next.js", "TypeScript", "Tailwind CSS"]],
+              ["Backend", ["Node.js", "NestJS", "PostgreSQL", "MongoDB", "Redis", "Prisma"]],
+              ["AI & integrations", ["OpenAI API", "AI Integrations", "Stripe", "OAuth", "REST APIs"]],
+              ["Delivery", ["Docker", "AWS", "CI/CD", "BullMQ"]],
+            ].map(([title, items]) => (
+              <div key={title} className="stack-group">
+                <h3>{title}</h3>
+                <div className="focus-tags">
+                  {items.map((t) => <List key={t} text={t} />)}
+                </div>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        <section id="faq" className="sample-section">
+          <h1 className="section-heading sample-heading">Questions.</h1>
+          <div className="faq-grid">
+            {[
+              ["Are you open to full-time roles and contract projects?", "Yes — senior full-stack roles and contract projects, including remote collaborations."],
+              ["Can you build a product from scratch to deployment?", "Yes. Most of my featured projects were built end-to-end, from database and APIs to frontend and deployment."],
+              ["Do you add AI features to existing products?", "Yes — AI integrations and automations with validation, timeouts, and clear fallbacks so they work reliably in production."],
+              ["How do we start?", "Message me on LinkedIn or WhatsApp with your product idea or role, and we will agree the next step."],
+            ].map(([q, a], i) => (
+              <details key={q} className="faq-item" open={i === 0}>
+                <summary>{q}<span className="faq-plus">+</span></summary>
+                <p>{a}</p>
+              </details>
+            ))}
+          </div>
+        </section>
+
+        <section className="contact-block">
+          <h1 className="section-heading contact-heading">Let&apos;s work together</h1>
+          <p>Open to senior full-stack roles and contract projects.</p>
+          <div className="contact-actions">
+            <a className="contact-cta" href="https://api.whatsapp.com/send/?phone=923326616636" target="_blank" rel="noreferrer">Schedule a call</a>
+            <a className="snapshot-chip" href="https://www.linkedin.com/in/hamad-hameed-profile/" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
+          </div>
+          <Socials className="mt-6" />
+        </section>
+
+        <BackToTop />
         <Footer />
       </div>
     </div>
