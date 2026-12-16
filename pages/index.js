@@ -9,7 +9,6 @@ import Cursor from "../components/Cursor";
 import data from "../data/portfolio.json";
 import List from "../components/TechTag/tag";
 import BackToTop from "../components/BackTop/btn";
-import { PinContainer } from "../components/ui/3d-pin";
 
 const projectMeta = {
   propitive: "AI · SaaS · Property Management",
@@ -27,21 +26,20 @@ function ProjectCard({ project, span }) {
   const domain = project.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
   return (
     <article className={`project-card span-${span}`}>
-      <PinContainer title={domain} href={project.url} containerClassName="project-pin-wrap">
-        <div className="project-inner">
-          <div className="project-imgwrap">
-            <img src={project.imageSrc} alt={`${project.title} screenshot`} />
-          </div>
-          <div className="project-body">
-            <h3>{project.title}</h3>
-            <p>{project.description}</p>
-            <div className="project-meta">
-              <span>{projectMeta[project.id] || "Full-Stack Development"}</span>
-              <a className="project-view" href={project.url} target="_blank" rel="noreferrer">View ↗</a>
-            </div>
+      <span className="project-pin">{domain}</span>
+      <div className="project-inner">
+        <div className="project-imgwrap">
+          <img src={project.imageSrc} alt={`${project.title} screenshot`} />
+        </div>
+        <div className="project-body">
+          <h3>{project.title}</h3>
+          <p>{project.description}</p>
+          <div className="project-meta">
+            <span>{projectMeta[project.id] || "Full-Stack Development"}</span>
+            <a className="project-view" href={project.url} target="_blank" rel="noreferrer">View ↗</a>
           </div>
         </div>
-      </PinContainer>
+      </div>
     </article>
   );
 }

@@ -252,3 +252,19 @@ html,body{overflow-x:hidden;max-width:100%}
 .span-3 .project-inner{width:min(300px,100%)}
 .span-4 .project-inner{width:min(410px,100%)}
 @media(max-width:860px){.project-inner,.span-3 .project-inner,.span-4 .project-inner,.span-6 .project-inner{width:min(420px,calc(100vw - 3rem))}}
+
+/* Professional project cards: normal flow, full slot width, pin hover */
+.projects-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:1.5rem;align-items:stretch}
+.project-card{position:relative;min-height:0;height:100%;background:transparent;border:none;overflow:visible;perspective:1000px}
+.span-6{grid-column:span 6}.span-3{grid-column:span 3}.span-4{grid-column:span 4}
+.project-inner{width:100%!important;max-width:100%;height:100%;display:flex;flex-direction:column;border:1px solid rgba(148,163,184,.28);border-radius:1.25rem;overflow:hidden;background:#0a0a0a;transition:transform .6s cubic-bezier(.2,.8,.2,1),border-color .3s;transform-origin:center center}
+.project-card:hover .project-inner{transform:rotateX(18deg) scale(.94);border-color:rgba(248,107,223,.55)}
+.project-imgwrap{aspect-ratio:16/9;flex:none}
+.span-6 .project-imgwrap{aspect-ratio:16/8}
+.project-body{flex:1;display:flex;flex-direction:column;padding:1.35rem}
+.project-body p{flex:1}
+.project-meta{margin-top:1.1rem;align-items:center}
+.project-pin{top:-14px;z-index:5}
+.project-card:hover .project-pin{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1180px){.span-6{grid-column:span 12}.span-3,.span-4{grid-column:span 6}}
+@media(max-width:700px){.projects-grid{grid-template-columns:1fr;gap:1.25rem}.span-6,.span-3,.span-4{grid-column:span 1}.project-inner{width:100%!important}.project-card:hover .project-inner{transform:none}}
