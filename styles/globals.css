@@ -216,3 +216,10 @@ body {
 @media(max-width:860px){.span-6{min-height:0}.span-6 .project-imgwrap{aspect-ratio:16/9}}
 
 /* container 1320, mobile featured height fix */
+
+.mobile-menu-panel{position:fixed;inset:0;z-index:100;background:radial-gradient(circle at top,rgba(248,107,223,.28),transparent 55%),radial-gradient(circle at bottom,rgba(107,107,248,.3),transparent 55%),#050505;color:#fff;padding:1.25rem;display:flex;flex-direction:column}
+.mobile-menu-top{display:flex;justify-content:space-between;align-items:center;font-weight:700;font-size:1.05rem}
+.mobile-menu-close{width:44px;height:44px;border:1px solid rgba(255,255,255,.3);border-radius:999px;font-size:1.1rem}
+.mobile-menu-links{display:flex;flex-direction:column;justify-content:center;flex:1;gap:.4rem}
+.mobile-menu-links button{font-family:"Sora",sans-serif;font-size:clamp(2rem,10vw,3rem);font-weight:800;text-align:left;padding:.45rem 0;color:#fff;background:transparent}
+.mobile-menu-links button:hover{background:transparent;color:#f0abfc;transform:translateX(6px)}

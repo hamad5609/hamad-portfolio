@@ -70,13 +70,13 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                 </Popover.Button>
               </div>
             </div>
-            <Popover.Panel
-              className={`absolute right-0 z-10 w-11/12 p-4 ${
-                theme === "dark" ? "bg-slate-800" : "bg-white"
-              } shadow-md rounded-md`}
-            >
+            <Popover.Panel className="mobile-menu-panel">
+              <div className="mobile-menu-top">
+                <span>{name} ☕︎</span>
+                <Popover.Button className="mobile-menu-close" aria-label="Close menu">✕</Popover.Button>
+              </div>
               {!isBlog ? (
-                <div className="grid grid-cols-1">
+                <div className="mobile-menu-links">
                   <Button onClick={() => router.push("/#services")}>Services</Button><Button onClick={handleWorkScroll}>Work</Button>
                   <Button onClick={handleAboutScroll}>Experience</Button><Button onClick={() => router.push("/#faq")}>FAQ</Button>
                   {/* {showBlog && (
@@ -95,7 +95,7 @@ const Header = ({ handleWorkScroll, handleAboutScroll, isBlog }) => {
                   </Button>
                 </div>
               ) : (
-                <div className="grid grid-cols-1">
+                <div className="mobile-menu-links">
                   <Button onClick={() => router.push("/")} classes="first:ml-1">
                     Home
                   </Button>
