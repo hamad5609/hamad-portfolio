@@ -25,7 +25,7 @@ const projectMeta = {
 function ProjectCard({ project, span }) {
   const domain = project.url.replace(/^https?:\/\//, "").replace(/\/$/, "");
   return (
-    <article className={`project-card span-${span}`}>
+    <article className={`project-card span-${span}`} tabIndex={0}>
       <span className="project-pin">{domain}</span>
       <div className="project-inner">
         <div className="project-imgwrap">

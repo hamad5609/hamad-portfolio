@@ -280,3 +280,7 @@ html,body{overflow-x:hidden;max-width:100%}
 .project-card:active .project-inner{transform:rotateX(18deg) scale(.94)}
 .project-card:active .project-pin{opacity:1;transform:translate(-50%,0)}
 }
+
+.project-card{outline:none}
+.project-card:focus .project-inner{transform:rotateX(18deg) scale(.94);border-color:rgba(248,107,223,.55)}
+.project-card:focus .project-pin{opacity:1;transform:translate(-50%,0)}
