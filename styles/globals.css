@@ -271,3 +271,12 @@ html,body{overflow-x:hidden;max-width:100%}
 .project-body p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.55;min-height:calc(1.55em * 3)}
 .project-body h3{min-height:2.6em}
 .span-6 .project-body h3,.span-4 .project-body h3{min-height:0}
+@media(max-width:700px){
+.project-card:active .project-inner,.project-card:focus-within .project-inner{transform:rotateX(18deg) scale(.94);border-color:rgba(248,107,223,.55)}
+.project-card:active .project-pin,.project-card:focus-within .project-pin{opacity:1;transform:translate(-50%,0)}
+.project-pin{display:block}
+}
+@media(hover:none){
+.project-card:active .project-inner{transform:rotateX(18deg) scale(.94)}
+.project-card:active .project-pin{opacity:1;transform:translate(-50%,0)}
+}
