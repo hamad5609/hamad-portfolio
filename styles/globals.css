@@ -268,3 +268,6 @@ html,body{overflow-x:hidden;max-width:100%}
 .project-card:hover .project-pin{opacity:1;transform:translate(-50%,0)}
 @media(max-width:1180px){.span-6{grid-column:span 12}.span-3,.span-4{grid-column:span 6}}
 @media(max-width:700px){.projects-grid{grid-template-columns:1fr;gap:1.25rem}.span-6,.span-3,.span-4{grid-column:span 1}.project-inner{width:100%!important}.project-card:hover .project-inner{transform:none}}
+.project-body p{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;line-height:1.55;min-height:calc(1.55em * 3)}
+.project-body h3{min-height:2.6em}
+.span-6 .project-body h3,.span-4 .project-body h3{min-height:0}
