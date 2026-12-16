@@ -251,7 +251,7 @@ export default function Home() {
             <a className="contact-cta" href="https://api.whatsapp.com/send/?phone=923326616636" target="_blank" rel="noreferrer">Schedule a call</a>
             <a className="snapshot-chip" href="https://www.linkedin.com/in/hamad-hameed-profile/" target="_blank" rel="noreferrer">Connect on LinkedIn</a>
           </div>
-          <Socials className="mt-6" />
+          <div className="flex justify-center"><Socials className="mt-6" /></div>
         </section>
 
         <BackToTop />

@@ -21,7 +21,7 @@ import React from "react";
 }
 
 const List = ({ text }) => (
-  <p className="px-3 py-1 bg-transparent poppins-light link text-sm rounded-lg shadow-sm border border-gray-300 hover:text-black hover:bg-white hover:shadow-md transition duration-300 ease-in-out">
+  <p className="px-3 py-1 bg-transparent link text-sm rounded-lg shadow-sm border border-gray-300 hover:text-black hover:bg-white hover:shadow-md transition duration-300 ease-in-out">
     {text}
   </p>
 );
