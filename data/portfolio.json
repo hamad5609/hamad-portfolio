@@ -7,7 +7,7 @@
   "showCursor": true,
   "showBlog": true,
   "darkMode": true,
-  "showResume": true,
+  "showResume": false,
   "socials": [
     {
       "id": "1",

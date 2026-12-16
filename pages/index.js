@@ -81,8 +81,22 @@ export default function Home() {
     <div className={`relative ${data.showCursor && "cursor-none"}`}>
       {data.showCursor && <Cursor />}
       <Head>
-        <title>{data.name} — Senior Full-Stack Engineer</title>
-        <meta name="description" content="Senior Full-Stack Engineer building scalable SaaS and AI-powered products with React, Next.js, Node.js, and NestJS." />
+        <title>Hamad Hameed ☕ — Senior Full-Stack Engineer | SaaS &amp; AI Products</title>
+        <meta name="description" content="☕ Hamad Hameed — Senior Full-Stack Engineer with 5+ years building scalable SaaS platforms, dashboards, and AI-powered products with React, Next.js, Node.js, and NestJS. Open to senior roles & contract work." />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Hamad Hameed ☕" />
+        <meta property="og:title" content="Hamad Hameed ☕ — Senior Full-Stack Engineer | SaaS & AI Products" />
+        <meta property="og:description" content="5+ years building scalable SaaS platforms and AI-powered products, from scratch to deployment. Open to senior roles & contract work." />
+        <meta property="og:url" content="https://hamadportfolio.vercel.app/" />
+        <meta property="og:image" content="https://hamadportfolio.vercel.app/og-image.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content="Hamad Hameed — Senior Full-Stack Engineer, SaaS and AI products" />
+        <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Hamad Hameed ☕ — Senior Full-Stack Engineer | SaaS & AI Products" />
+        <meta name="twitter:description" content="5+ years building scalable SaaS platforms and AI-powered products, from scratch to deployment." />
+        <meta name="twitter:image" content="https://hamadportfolio.vercel.app/og-image.jpg" />
+        <link rel="canonical" href="https://hamadportfolio.vercel.app/" />
       </Head>
       <div className="gradient-circle"></div>
       <div className="gradient-circle-bottom"></div>
