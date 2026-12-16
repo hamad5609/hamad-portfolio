@@ -96,10 +96,9 @@ export default function Home() {
         <section className="hero-grid">
           <div>
             <p className="availability"><span className="avail-dot"></span> Open to senior roles &amp; contract work</p>
-            <h1 ref={textOne} className="hero-line">{data.headerTaglineOne}</h1>
+            <h1 ref={textOne} className="hero-line">Hello <span className="wave-hand">👋</span></h1>
             <h1 ref={textTwo} className="hero-line">{data.headerTaglineTwo}</h1>
-            <h1 ref={textThree} className="hero-line">{data.headerTaglineThree} —</h1>
-            <h1 ref={textFour} className="hero-line">{data.headerTaglineFour}.</h1>
+            <h1 ref={textThree} className="hero-line hero-line-sub">{data.headerTaglineThree} — {data.headerTaglineFour}.</h1>
             <Socials className="mt-6" />
           </div>
           <aside className="snapshot-card">
