@@ -284,3 +284,10 @@ html,body{overflow-x:hidden;max-width:100%}
 .project-card{outline:none}
 .project-card:focus .project-inner{transform:rotateX(18deg) scale(.94);border-color:rgba(248,107,223,.55)}
 .project-card:focus .project-pin{opacity:1;transform:translate(-50%,0)}
+html[data-theme="light"] body{background:#fff;color:#111827}
+html[data-theme="light"] .project-inner{background:#fff;color:#111827;border-color:rgba(15,23,42,.14);box-shadow:0 10px 30px rgba(15,23,42,.08)}
+html[data-theme="light"] .snapshot-card,html[data-theme="light"] .info-card,html[data-theme="light"] .value-card,html[data-theme="light"] .faq-item,html[data-theme="light"] .experience-copy{background:#f8fafc;color:#111827;border-color:rgba(15,23,42,.12)}
+html[data-theme="light"] .highlights-strip,html[data-theme="light"] .process-strip{border-color:rgba(15,23,42,.12)}
+html[data-theme="light"] .service-item:hover{background:#f1f5f9}
+html[data-theme="light"] .project-view{border-color:rgba(15,23,42,.25);color:#111827}
+html[data-theme="light"] .project-view:hover{color:#fff}
