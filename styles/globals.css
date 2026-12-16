@@ -237,3 +237,13 @@ body {
 @media(max-width:860px){.project-card,.span-6{min-height:430px}.project-inner{width:calc(100vw - 4rem)}}
 .span-3 .project-inner{width:min(295px,calc(100vw - 4rem))}
 .span-4 .project-inner{width:min(400px,calc(100vw - 4rem))}
+html,body{overflow-x:hidden;max-width:100%}
+*,*:before,*:after{box-sizing:border-box}
+.sample-container{width:100%;margin-left:auto;margin-right:auto}
+.projects-grid,.services-grid,.value-grid,.stack-grid,.experience-grid,.hero-grid{min-width:0}
+.project-card{min-width:0}
+.project-inner{max-width:100%}
+.span-6 .project-inner{width:min(560px,100%)}
+.span-3 .project-inner{width:min(295px,100%)}
+.span-4 .project-inner{width:min(400px,100%)}
+@media(max-width:860px){.project-inner,.span-3 .project-inner,.span-4 .project-inner,.span-6 .project-inner{width:min(420px,calc(100vw - 3rem))}.projects-grid{gap:1rem}}
